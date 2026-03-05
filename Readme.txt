@@ -1,0 +1,1 @@
+# Run cmd: py generate_qr.py
